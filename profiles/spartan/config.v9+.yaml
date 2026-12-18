@@ -34,7 +34,7 @@ cluster-generic-submit-cmd: mkdir -p logs/slurm/{rule} &&
   {resources.partitionFlag}
   --cpus-per-task={threads}
   --mem={resources.mem_mb}
-  --job-name={rule}-smk
+  --job-name=smk-{rule}
   --output=logs/slurm/{rule}/{rule}-%j.out
   --parsable
   --gpus={resources.gpu}
@@ -62,16 +62,11 @@ set-resources:
   annooddities:
     runtime: "12h"
   tiberius:
-    # try a max allocation for this genome
     # gpu-h100 nodes have 285 GB RAM and 192 CPUs
     # gpu-a100 nodes have 594 GB RAM and 384 CPUs
     # see https://rcs-knowledge-hub.atlassian.net/wiki/spaces/KB/pages/958398465/Understanding+scheduling
-    partitionFlag: "--partition=gpu-h100"
+    partitionFlag: "--partition=gpu-a100"
     mem: "256G"
-    runtime: "7d"
-  atol_qc_annotation:
     runtime: "24h"
-set-threads:
-    tiberius: 192
 use-apptainer: true
 use-conda: False
