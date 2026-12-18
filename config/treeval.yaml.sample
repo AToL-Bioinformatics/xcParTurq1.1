@@ -21,8 +21,6 @@ hic_data:
   hic_cram:
     - ${PWD}/results/qc/reads/Hi-C/bpa-avid-illumina-shortread-668783-23jg5llt3.cram
   hic_aligner: bwamem2
-kmer_profile:
-  kmer_length: 31
 self_comp:
   motif_len: 0
 intron:
