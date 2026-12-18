@@ -14,7 +14,7 @@ source profiles/spartan/lib/nextflow_env.sh
 
 # Pipeline configuration
 PIPELINE="treeval"
-PIPELINE_VERSION="1.4.5"
+PIPELINE_VERSION="1.5.2"
 SAMPLE_ID="$(get_sample_id)"
 
 # Setup nextflow
