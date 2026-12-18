@@ -5,7 +5,8 @@ assembly:
   latin_name: Pareledone turqueti
   defined_class: Cephalopoda
   project_id: AToL
-reference_file: ${PWD}/results/ascc/xcParTurq1.1/pacbio_hifi.phased/PRIMARY_HAPLO_combined.fasta.gz
+# ASCC output from purged, scaffolded assembly (hap1)
+reference_file: ${PWD}/resources/xcParTurq1.1_PRIMARY_autofiltered.fasta.gz
 map_order: length
 assem_reads:
   read_type: hifi
@@ -20,10 +21,6 @@ hic_data:
   hic_cram:
     - ${PWD}/results/qc/reads/Hi-C/bpa-avid-illumina-shortread-668783-23jg5llt3.cram
   hic_aligner: bwamem2
-kmer_profile:
-  # kmer_length will act as input for kmer_read_cov fastk and as the name of folder in profile_dir
-  kmer_length: 31
-  profile: ${PWD}/results/genomeassembly/xcParTurq1.1/xcParTurq1.1.pacbio_hifi.phased
 self_comp:
   motif_len: 0
 intron:
