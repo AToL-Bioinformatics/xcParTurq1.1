@@ -73,7 +73,5 @@ set-resources:
     partitionFlag: "--partition=gpu-a100"
     mem: "256G"
     runtime: "24h"
-  hic_qc:
-    runtime: "12h"
 use-apptainer: true
 use-conda: False
